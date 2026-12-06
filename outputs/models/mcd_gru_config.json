@@ -1,0 +1,18 @@
+{
+    "ticker": "MCD",
+    "company_name": "McDonald's Corporation",
+    "model_type": "Optimized Return-Based GRU",
+    "input_size": 1,
+    "hidden_size": 32,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "learning_rate": 0.001,
+    "lookback_window": 60,
+    "forecast_horizon": 20,
+    "input_feature": "Daily_Return",
+    "target": "Daily_Return",
+    "scaler_type": "StandardScaler",
+    "forecast_price_basis": "Adjusted Closing Price",
+    "latest_training_observation": "2008-10-09",
+    "forecast_origin": "2026-12-02"
+}
