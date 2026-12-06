@@ -84,7 +84,7 @@ change = (end / start - 1) * 100
 
 st.markdown(
     f"""
-    <div class="glass">
+    <div class="glass" style="padding: 1rem; margin-bottom: 1rem;">
         <div class="eyebrow">
             {t("real")} · OPTIMIZED RETURN-BASED GRU
         </div>

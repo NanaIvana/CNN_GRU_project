@@ -253,6 +253,7 @@ def t(key):
     return COPY.get(lang, COPY["en"]).get(key, key)
 
 
+
 # ============================================================
 # PAGE HEADER
 # ============================================================
@@ -280,7 +281,7 @@ def page_header(title, subtitle=None, icon=None):
 
     with right:
         is_french = st.toggle(
-            "FR",
+            "EN / FR",
             value=st.session_state.get("language") == "fr",
             key="lang_toggle",
             help="Switch English / Français"
@@ -288,9 +289,8 @@ def page_header(title, subtitle=None, icon=None):
 
         st.session_state.language = "fr" if is_french else "en"
 
-        st.caption("FR" if is_french else "EN")
-
     st.write("")
+
 
 
 # ============================================================
