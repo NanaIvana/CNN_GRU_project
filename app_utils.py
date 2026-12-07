@@ -290,6 +290,7 @@ def page_header(title, subtitle=None, icon=None):
         st.session_state.language = "fr" if is_french else "en"
 
     st.write("")
+    
 
 
 
