@@ -1,0 +1,6 @@
+class_name,Training,Validation,Testing,Total
+Acne and Rosacea Photos,596,128,128,852
+Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,301,64,65,430
+Atopic Dermatitis Photos,85,18,19,122
+Cellulitis Impetigo and other Bacterial Infections,55,12,11,78
+Eczema Photos,24,5,5,34

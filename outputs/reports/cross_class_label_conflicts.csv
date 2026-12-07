@@ -1,0 +1,7 @@
+split,class_name,image_path,sha256
+train,Acne and Rosacea Photos,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\train\Acne and Rosacea Photos\gram-negative-folliculitis-1.jpg,1b360fb4201e53a8d95bf3a2b9e4f0b1fdb82a7aba7a19807fc92aebb15b0478
+train,Cellulitis Impetigo and other Bacterial Infections,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\train\Cellulitis Impetigo and other Bacterial Infections\Folliculitis-Gram-Negative-1.jpg,1b360fb4201e53a8d95bf3a2b9e4f0b1fdb82a7aba7a19807fc92aebb15b0478
+train,Atopic Dermatitis Photos,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\train\Atopic Dermatitis Photos\03DermatitisLids.jpg,3ef83a31e4585058f36d0141f20a9846894e7af03d8960cad6e8e5277591d286
+train,Eczema Photos,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\train\Eczema Photos\03DermatitisLids.jpg,3ef83a31e4585058f36d0141f20a9846894e7af03d8960cad6e8e5277591d286
+test,Atopic Dermatitis Photos,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\test\Atopic Dermatitis Photos\03DermatitisLids1.jpg,917bf99eadf6950d24862b6b45b98381ea14a14154c9c4ebb1d30dc14f6c575b
+test,Eczema Photos,c:\Users\LENOVO\Desktop\SN_deep_learning\data\raw\skin_disease\test\Eczema Photos\03DermatitisLids1.jpg,917bf99eadf6950d24862b6b45b98381ea14a14154c9c4ebb1d30dc14f6c575b

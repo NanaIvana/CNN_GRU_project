@@ -1,0 +1,6 @@
+,Predicted: Acne and Rosacea Photos,Predicted: Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,Predicted: Atopic Dermatitis Photos,Predicted: Cellulitis Impetigo and other Bacterial Infections,Predicted: Eczema Photos
+Actual: Acne and Rosacea Photos,56,16,21,28,7
+Actual: Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,3,52,1,9,0
+Actual: Atopic Dermatitis Photos,4,0,15,0,0
+Actual: Cellulitis Impetigo and other Bacterial Infections,3,1,2,4,1
+Actual: Eczema Photos,0,0,0,0,5

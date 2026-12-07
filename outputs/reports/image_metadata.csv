@@ -1,0 +1,1517 @@
+split,class,filename,width,height,resolution,color_mode,aspect_ratio
+train,Acne and Rosacea Photos,07Acne081101.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07AcnePittedScars1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07PerioralDermEye.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07PerioralDermq.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07PerioralSteroid1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07PerlecheAccutane.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07Rhinophyma1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07Rhinophyma1a.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07Rhinophymaq.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07rhnophymas032105.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,07rhnophymas0321051.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,07RosaceaFulFAce.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaK0216.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaK02161.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaK02162.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaK02163.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07RosaceaK02166.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaMilia0120.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,07RosaceaOK082806.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,07RosaceaOK0828062.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,07RosaceaOK0828063.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,07rosaceaTreated091806OK.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,07sebDerem110105.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,07sebDerem1101051.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,07sebDerem1101052.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,07SteroidPerioral1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07SteroidRosacea.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,07VascularFace0120.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,08PerioralDerm0203.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,08PerioralDerm1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,23VesselsNose.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-closed-comedo-002.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-closed-comedo-003.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-closed-comedo-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-closed-comedo-10.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Acne and Rosacea Photos,acne-closed-comedo-11.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Acne and Rosacea Photos,acne-closed-comedo-12.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,acne-closed-comedo-14.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-closed-comedo-15.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,acne-closed-comedo-16.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-closed-comedo-17.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Acne and Rosacea Photos,acne-closed-comedo-19.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,acne-closed-comedo-2.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-closed-comedo-20.jpg,720,458,720x458,RGB,1.5720524017467248
+train,Acne and Rosacea Photos,acne-closed-comedo-21.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Acne and Rosacea Photos,acne-closed-comedo-22.jpg,466,720,466x720,RGB,0.6472222222222223
+train,Acne and Rosacea Photos,acne-closed-comedo-24.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,acne-closed-comedo-25.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-closed-comedo-26.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-closed-comedo-28.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-closed-comedo-3.jpg,478,720,478x720,RGB,0.6638888888888889
+train,Acne and Rosacea Photos,acne-closed-comedo-31.jpg,720,491,720x491,RGB,1.4663951120162932
+train,Acne and Rosacea Photos,acne-closed-comedo-32.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-closed-comedo-33.jpg,658,720,658x720,RGB,0.9138888888888889
+train,Acne and Rosacea Photos,acne-closed-comedo-34.jpg,720,588,720x588,RGB,1.2244897959183674
+train,Acne and Rosacea Photos,acne-closed-comedo-35.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-closed-comedo-38.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-closed-comedo-39.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-closed-comedo-4.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-closed-comedo-40.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-closed-comedo-5.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-closed-comedo-6.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-closed-comedo-7.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,acne-closed-comedo-8.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-Closed-Comedo.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-10.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-100.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,acne-cystic-102.jpg,481,720,481x720,RGB,0.6680555555555555
+train,Acne and Rosacea Photos,acne-cystic-104.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-cystic-105.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-106.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-108.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-109.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,acne-cystic-11.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-111.jpg,720,492,720x492,RGB,1.4634146341463414
+train,Acne and Rosacea Photos,acne-cystic-112.jpg,470,720,470x720,RGB,0.6527777777777778
+train,Acne and Rosacea Photos,acne-cystic-115.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Acne and Rosacea Photos,acne-cystic-116.jpg,720,461,720x461,RGB,1.561822125813449
+train,Acne and Rosacea Photos,acne-cystic-118.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Acne and Rosacea Photos,acne-cystic-119.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-122.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-cystic-123.jpg,463,720,463x720,RGB,0.6430555555555556
+train,Acne and Rosacea Photos,acne-cystic-124.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,acne-cystic-125.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-126.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,acne-cystic-128.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-cystic-129.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-cystic-13.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-130.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-131.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,acne-cystic-132.jpg,720,478,720x478,RGB,1.506276150627615
+train,Acne and Rosacea Photos,acne-cystic-133.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-cystic-134.jpg,651,720,651x720,RGB,0.9041666666666667
+train,Acne and Rosacea Photos,acne-cystic-138.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-cystic-139.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-14.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-cystic-140.jpg,720,490,720x490,RGB,1.469387755102041
+train,Acne and Rosacea Photos,acne-cystic-144.jpg,603,720,603x720,RGB,0.8375
+train,Acne and Rosacea Photos,acne-cystic-145.jpg,720,602,720x602,RGB,1.196013289036545
+train,Acne and Rosacea Photos,acne-cystic-146.jpg,592,720,592x720,RGB,0.8222222222222222
+train,Acne and Rosacea Photos,acne-cystic-148.jpg,720,587,720x587,RGB,1.2265758091993186
+train,Acne and Rosacea Photos,acne-cystic-149.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-cystic-15.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-151.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-cystic-16.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-17.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-18.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-25.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-26.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-28.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-29.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-cystic-3.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-30.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-31.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-cystic-33.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-34.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-4.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-40.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-42.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-46.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-47.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-cystic-48.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-49.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-50.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-51.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,acne-cystic-52.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-53.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-54.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-cystic-55.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-56.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-57.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-58.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-59.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-6.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-cystic-60.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-61.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-85.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,acne-cystic-86.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-cystic-89.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,acne-cystic-90.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-cystic-92.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,acne-cystic-93.jpg,720,598,720x598,RGB,1.2040133779264215
+train,Acne and Rosacea Photos,acne-cystic-94.jpg,592,720,592x720,RGB,0.8222222222222222
+train,Acne and Rosacea Photos,acne-cystic-95.jpg,603,720,603x720,RGB,0.8375
+train,Acne and Rosacea Photos,acne-cystic-96.jpg,593,720,593x720,RGB,0.8236111111111111
+train,Acne and Rosacea Photos,acne-cystic-98.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,acne-cystic-99.jpg,496,720,496x720,RGB,0.6888888888888889
+train,Acne and Rosacea Photos,acne-excoriated-12.jpg,720,504,720x504,RGB,1.4285714285714286
+train,Acne and Rosacea Photos,acne-excoriated-13.jpg,496,720,496x720,RGB,0.6888888888888889
+train,Acne and Rosacea Photos,acne-excoriated-16.jpg,496,720,496x720,RGB,0.6888888888888889
+train,Acne and Rosacea Photos,acne-excoriated-17.jpg,720,511,720x511,RGB,1.4090019569471623
+train,Acne and Rosacea Photos,acne-excoriated-18.jpg,479,720,479x720,RGB,0.6652777777777777
+train,Acne and Rosacea Photos,acne-excoriated-19.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,acne-excoriated-20.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-excoriated-21.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-excoriated-22.jpg,720,496,720x496,RGB,1.4516129032258065
+train,Acne and Rosacea Photos,acne-excoriated-23.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-excoriated-24.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-excoriated-26.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,acne-excoriated-29.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-excoriated-30.jpg,720,494,720x494,RGB,1.45748987854251
+train,Acne and Rosacea Photos,acne-excoriated-4.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-excoriated-5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-excoriated-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-histology-3.jpg,720,492,720x492,RGB,1.4634146341463414
+train,Acne and Rosacea Photos,acne-histology-4.jpg,720,490,720x490,RGB,1.469387755102041
+train,Acne and Rosacea Photos,acne-infantile-1.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-infantile-10.jpg,490,720,490x720,RGB,0.6805555555555556
+train,Acne and Rosacea Photos,acne-infantile-11.jpg,486,720,486x720,RGB,0.675
+train,Acne and Rosacea Photos,acne-infantile-12.jpg,498,720,498x720,RGB,0.6916666666666667
+train,Acne and Rosacea Photos,acne-infantile-14.jpg,720,612,720x612,RGB,1.1764705882352942
+train,Acne and Rosacea Photos,acne-infantile-2.jpg,720,496,720x496,RGB,1.4516129032258065
+train,Acne and Rosacea Photos,acne-infantile-3.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,acne-infantile-4.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-infantile-5.jpg,475,720,475x720,RGB,0.6597222222222222
+train,Acne and Rosacea Photos,acne-infantile-6.jpg,498,720,498x720,RGB,0.6916666666666667
+train,Acne and Rosacea Photos,acne-infantile-7.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-open-comedo-10.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-open-comedo-11.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-13.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-open-comedo-15.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-open-comedo-17.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-open-comedo-18.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-open-comedo-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-21.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-open-comedo-22.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-open-comedo-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-27.jpg,493,720,493x720,RGB,0.6847222222222222
+train,Acne and Rosacea Photos,acne-open-comedo-28.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-open-comedo-29.jpg,470,720,470x720,RGB,0.6527777777777778
+train,Acne and Rosacea Photos,acne-open-comedo-30.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,acne-open-comedo-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-32.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-open-comedo-33.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-open-comedo-35.jpg,469,720,469x720,RGB,0.6513888888888889
+train,Acne and Rosacea Photos,acne-open-comedo-38.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-open-comedo-39.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,acne-open-comedo-40.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-open-comedo-41.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Acne and Rosacea Photos,acne-open-comedo-43.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-open-comedo-44.jpg,720,610,720x610,RGB,1.180327868852459
+train,Acne and Rosacea Photos,acne-open-comedo-46.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,acne-open-comedo-47.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,acne-open-comedo-49.jpg,466,720,466x720,RGB,0.6472222222222223
+train,Acne and Rosacea Photos,acne-open-comedo-5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-50.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,acne-open-comedo-51.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,acne-open-comedo-52.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,acne-open-comedo-54.jpg,720,462,720x462,RGB,1.5584415584415585
+train,Acne and Rosacea Photos,acne-open-comedo-56.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,acne-open-comedo-57.jpg,720,476,720x476,RGB,1.5126050420168067
+train,Acne and Rosacea Photos,acne-open-comedo-58.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-open-comedo-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-61.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-open-comedo-63.jpg,720,450,720x450,RGB,1.6
+train,Acne and Rosacea Photos,acne-open-comedo-64.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-65.jpg,478,720,478x720,RGB,0.6638888888888889
+train,Acne and Rosacea Photos,acne-open-comedo-66.jpg,467,720,467x720,RGB,0.6486111111111111
+train,Acne and Rosacea Photos,acne-open-comedo-67.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-open-comedo-69.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-open-comedo-70.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-71.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-open-comedo-72.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-open-comedo-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-primary-lesion-2.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-primary-lesion-3.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-primary-lesion-4.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-primary-lesion-6.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-pustular-1.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-pustular-12.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-13.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-14.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-15.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-16.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-17.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-pustular-20.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-pustular-22.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-pustular-23.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-pustular-24.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-pustular-25.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-pustular-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-28.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-pustular-29.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,acne-pustular-30.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-pustular-31.jpg,720,482,720x482,RGB,1.4937759336099585
+train,Acne and Rosacea Photos,acne-pustular-32.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-pustular-33.jpg,720,486,720x486,RGB,1.4814814814814814
+train,Acne and Rosacea Photos,acne-pustular-35.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,acne-pustular-37.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-38.jpg,720,461,720x461,RGB,1.561822125813449
+train,Acne and Rosacea Photos,acne-pustular-39.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,acne-pustular-40.jpg,482,720,482x720,RGB,0.6694444444444444
+train,Acne and Rosacea Photos,acne-pustular-42.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-pustular-45.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-pustular-46.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Acne and Rosacea Photos,acne-pustular-47.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,acne-pustular-48.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-49.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Acne and Rosacea Photos,acne-pustular-5.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,acne-pustular-50.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-pustular-51.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,acne-pustular-52.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,acne-pustular-54.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-pustular-55.jpg,469,720,469x720,RGB,0.6513888888888889
+train,Acne and Rosacea Photos,acne-pustular-56.jpg,490,720,490x720,RGB,0.6805555555555556
+train,Acne and Rosacea Photos,acne-pustular-57.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,acne-pustular-58.jpg,649,720,649x720,RGB,0.9013888888888889
+train,Acne and Rosacea Photos,acne-pustular-59.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-60.jpg,720,658,720x658,RGB,1.094224924012158
+train,Acne and Rosacea Photos,acne-pustular-61.jpg,720,585,720x585,RGB,1.2307692307692308
+train,Acne and Rosacea Photos,acne-pustular-63.jpg,720,617,720x617,RGB,1.1669367909238249
+train,Acne and Rosacea Photos,acne-pustular-64.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-pustular-65.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,acne-pustular-66.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,acne-pustular-67.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,acne-pustular-70.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-71.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-pustular-73.jpg,478,720,478x720,RGB,0.6638888888888889
+train,Acne and Rosacea Photos,acne-pustular-9.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,acne-scar-1.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,acne-scar-2.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-scar-3.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,acne-scar-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,anal-Comedones-1.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,ComedonesEars-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,fordyce-spots-1.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,fordyce-spots-2.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Acne and Rosacea Photos,fordyce-spots-3.jpg,720,504,720x504,RGB,1.4285714285714286
+train,Acne and Rosacea Photos,fordyce-spots-5.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Acne and Rosacea Photos,fordyce-spots-6.jpg,720,495,720x495,RGB,1.4545454545454546
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-10.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-100.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-101.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-103.jpg,491,720,491x720,RGB,0.6819444444444445
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-104.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-105.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-107.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-11.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-16.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-17.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-2.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-20.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-21.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-22.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-25.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-29.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-3.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-30.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-34.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-35.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-38.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-39.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-40.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-41.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-46.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-47.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-48.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-49.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-5.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-50.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-51.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-52.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-53.jpg,475,720,475x720,RGB,0.6597222222222222
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-54.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-55.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-57.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-6.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-60.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-66.jpg,495,720,495x720,RGB,0.6875
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-69.jpg,720,491,720x491,RGB,1.4663951120162932
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-7.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-71.jpg,720,493,720x493,RGB,1.460446247464503
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-72.jpg,493,720,493x720,RGB,0.6847222222222222
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-73.jpg,493,720,493x720,RGB,0.6847222222222222
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-75.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-78.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-81.jpg,720,484,720x484,RGB,1.487603305785124
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-83.jpg,720,489,720x489,RGB,1.4723926380368098
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-84.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-85.jpg,720,488,720x488,RGB,1.4754098360655739
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-86.jpg,720,491,720x491,RGB,1.4663951120162932
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-87.jpg,486,720,486x720,RGB,0.675
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-89.jpg,720,493,720x493,RGB,1.460446247464503
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-90.jpg,720,494,720x494,RGB,1.45748987854251
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-91.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-92.jpg,720,498,720x498,RGB,1.4457831325301205
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-96.jpg,602,720,602x720,RGB,0.8361111111111111
+train,Acne and Rosacea Photos,hidradenitis-suppurativa-99.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,hidradenitis-Suppurativa-Areola-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,Hidradenitis-Suppurativa-Areola-2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,hyperhidrosis-2.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,hyperhidrosis-4.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,hyperhidrosis-5.jpg,720,501,720x501,RGB,1.437125748502994
+train,Acne and Rosacea Photos,milia-1.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,milia-11.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,milia-14.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,milia-15.jpg,720,596,720x596,RGB,1.2080536912751678
+train,Acne and Rosacea Photos,milia-19.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,milia-4.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,milia-5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,milia-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,milia-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,minocycline-pigmentation-1.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,minocycline-pigmentation-10.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,minocycline-pigmentation-12.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,minocycline-pigmentation-2.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,minocycline-pigmentation-4.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,minocycline-pigmentation-8.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,minocycline-pigmentation-9.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,nevus-comedonicus-2.jpg,500,720,500x720,RGB,0.6944444444444444
+train,Acne and Rosacea Photos,nevus-comedonicus-3.jpg,493,720,493x720,RGB,0.6847222222222222
+train,Acne and Rosacea Photos,nevus-comedonicus-4.jpg,499,720,499x720,RGB,0.6930555555555555
+train,Acne and Rosacea Photos,nevus-comedonicus-5.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,nevus-comedonicus-8.jpg,497,585,497x585,RGB,0.8495726495726496
+train,Acne and Rosacea Photos,perioral-dermatitis-1.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-10.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-100.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,perioral-dermatitis-101.jpg,474,720,474x720,RGB,0.6583333333333333
+train,Acne and Rosacea Photos,perioral-dermatitis-102.jpg,720,462,720x462,RGB,1.5584415584415585
+train,Acne and Rosacea Photos,perioral-dermatitis-103.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,perioral-dermatitis-104.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-105.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,perioral-dermatitis-106.jpg,720,453,720x453,RGB,1.5894039735099337
+train,Acne and Rosacea Photos,perioral-dermatitis-107.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,perioral-dermatitis-109.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,perioral-dermatitis-11.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,perioral-dermatitis-110.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,perioral-dermatitis-111.jpg,720,484,720x484,RGB,1.487603305785124
+train,Acne and Rosacea Photos,perioral-dermatitis-113.jpg,720,593,720x593,RGB,1.2141652613827993
+train,Acne and Rosacea Photos,perioral-dermatitis-115.jpg,720,458,720x458,RGB,1.5720524017467248
+train,Acne and Rosacea Photos,perioral-dermatitis-117.jpg,477,720,477x720,RGB,0.6625
+train,Acne and Rosacea Photos,perioral-dermatitis-118.jpg,720,476,720x476,RGB,1.5126050420168067
+train,Acne and Rosacea Photos,perioral-dermatitis-12.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-120.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Acne and Rosacea Photos,perioral-dermatitis-122.jpg,482,720,482x720,RGB,0.6694444444444444
+train,Acne and Rosacea Photos,perioral-dermatitis-125.jpg,720,489,720x489,RGB,1.4723926380368098
+train,Acne and Rosacea Photos,perioral-dermatitis-126.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,perioral-dermatitis-128.jpg,720,561,720x561,RGB,1.2834224598930482
+train,Acne and Rosacea Photos,perioral-dermatitis-135.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-136.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-137.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,perioral-dermatitis-138.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-139.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-140.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,perioral-dermatitis-16.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-17.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-18.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-2.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-20.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-21.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-22.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-23.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,perioral-dermatitis-24.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,perioral-dermatitis-25.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-26.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-27.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-28.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-29.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-3.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-30.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-37.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-38.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-39.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-4.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-40.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-41.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-45.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-46.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-48.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-49.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-5.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-50.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-54.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-55.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,perioral-dermatitis-57.jpg,427,544,427x544,RGB,0.7849264705882353
+train,Acne and Rosacea Photos,perioral-dermatitis-58.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,perioral-dermatitis-82.jpg,720,462,720x462,RGB,1.5584415584415585
+train,Acne and Rosacea Photos,perioral-dermatitis-83.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,perioral-dermatitis-84.jpg,487,462,487x462,RGB,1.0541125541125542
+train,Acne and Rosacea Photos,perioral-dermatitis-85.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,perioral-dermatitis-87.jpg,720,465,720x465,RGB,1.5483870967741935
+train,Acne and Rosacea Photos,perioral-dermatitis-9.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,perioral-dermatitis-91.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,perioral-dermatitis-92.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Acne and Rosacea Photos,perioral-dermatitis-94.jpg,720,540,720x540,RGB,1.3333333333333333
+train,Acne and Rosacea Photos,perioral-dermatitis-95.jpg,720,550,720x550,RGB,1.309090909090909
+train,Acne and Rosacea Photos,perioral-dermatitis-96.jpg,720,470,720x470,RGB,1.5319148936170213
+train,Acne and Rosacea Photos,perioral-dermatitis-97.jpg,720,495,720x495,RGB,1.4545454545454546
+train,Acne and Rosacea Photos,perioral-dermatitis-99.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rhinophyma-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rhinophyma-2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rhinophyma-4.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Acne and Rosacea Photos,rhinophyma.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-1.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-10.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-100.jpg,720,478,720x478,RGB,1.506276150627615
+train,Acne and Rosacea Photos,rosacea-102.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Acne and Rosacea Photos,rosacea-104.jpg,475,720,475x720,RGB,0.6597222222222222
+train,Acne and Rosacea Photos,rosacea-106.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,rosacea-107.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Acne and Rosacea Photos,rosacea-111.jpg,720,477,720x477,RGB,1.509433962264151
+train,Acne and Rosacea Photos,rosacea-112.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-113.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-114.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-115.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-117.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-118.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-12.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-13.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-14.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-17.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-19.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-2.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-21.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-22.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-23.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-24.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-27.jpg,638,438,638x438,RGB,1.45662100456621
+train,Acne and Rosacea Photos,rosacea-3.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-30.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-32.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-33.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-35.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-38.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-40.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-41.jpg,326,409,326x409,RGB,0.7970660146699267
+train,Acne and Rosacea Photos,rosacea-42.jpg,404,405,404x405,RGB,0.9975308641975309
+train,Acne and Rosacea Photos,rosacea-44.jpg,412,471,412x471,RGB,0.8747346072186837
+train,Acne and Rosacea Photos,rosacea-45.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-46.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Acne and Rosacea Photos,rosacea-47.jpg,475,720,475x720,RGB,0.6597222222222222
+train,Acne and Rosacea Photos,rosacea-48.jpg,490,720,490x720,RGB,0.6805555555555556
+train,Acne and Rosacea Photos,rosacea-50.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Acne and Rosacea Photos,rosacea-55.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-56.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-57.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Acne and Rosacea Photos,rosacea-58.jpg,494,720,494x720,RGB,0.6861111111111111
+train,Acne and Rosacea Photos,rosacea-59.jpg,486,720,486x720,RGB,0.675
+train,Acne and Rosacea Photos,rosacea-6.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-60.jpg,491,720,491x720,RGB,0.6819444444444445
+train,Acne and Rosacea Photos,rosacea-61.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-62.jpg,720,490,720x490,RGB,1.469387755102041
+train,Acne and Rosacea Photos,rosacea-63.jpg,479,720,479x720,RGB,0.6652777777777777
+train,Acne and Rosacea Photos,rosacea-64.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-65.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-67.jpg,720,469,720x469,RGB,1.535181236673774
+train,Acne and Rosacea Photos,rosacea-68.jpg,595,720,595x720,RGB,0.8263888888888888
+train,Acne and Rosacea Photos,rosacea-69.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Acne and Rosacea Photos,rosacea-70.jpg,619,720,619x720,RGB,0.8597222222222223
+train,Acne and Rosacea Photos,rosacea-71.jpg,586,720,586x720,RGB,0.8138888888888889
+train,Acne and Rosacea Photos,rosacea-76.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,rosacea-77.jpg,720,522,720x522,RGB,1.3793103448275863
+train,Acne and Rosacea Photos,rosacea-81.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Acne and Rosacea Photos,rosacea-83.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Acne and Rosacea Photos,rosacea-84.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Acne and Rosacea Photos,rosacea-85.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,rosacea-86.jpg,491,720,491x720,RGB,0.6819444444444445
+train,Acne and Rosacea Photos,rosacea-87.jpg,483,720,483x720,RGB,0.6708333333333333
+train,Acne and Rosacea Photos,rosacea-89.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Acne and Rosacea Photos,rosacea-9.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-90.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Acne and Rosacea Photos,rosacea-91.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Acne and Rosacea Photos,rosacea-92.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Acne and Rosacea Photos,rosacea-93.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Acne and Rosacea Photos,rosacea-94.jpg,495,720,495x720,RGB,0.6875
+train,Acne and Rosacea Photos,rosacea-96.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Acne and Rosacea Photos,rosacea-97.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Acne and Rosacea Photos,rosacea-98.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-99.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Acne and Rosacea Photos,rosacea-granulomatous-1.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Acne and Rosacea Photos,rosacea-nose-11.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-12.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-13.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-14.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-18.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-nose-19.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-nose-2.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-nose-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-nose-22.jpg,720,617,720x617,RGB,1.1669367909238249
+train,Acne and Rosacea Photos,rosacea-nose-23.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,rosacea-nose-26.jpg,469,720,469x720,RGB,0.6513888888888889
+train,Acne and Rosacea Photos,rosacea-nose-28.jpg,467,720,467x720,RGB,0.6486111111111111
+train,Acne and Rosacea Photos,rosacea-nose-29.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Acne and Rosacea Photos,rosacea-nose-3.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-nose-32.jpg,470,720,470x720,RGB,0.6527777777777778
+train,Acne and Rosacea Photos,rosacea-nose-34.jpg,478,720,478x720,RGB,0.6638888888888889
+train,Acne and Rosacea Photos,rosacea-nose-35.jpg,491,720,491x720,RGB,0.6819444444444445
+train,Acne and Rosacea Photos,rosacea-nose-36.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Acne and Rosacea Photos,rosacea-nose-4.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-nose-40.jpg,474,720,474x720,RGB,0.6583333333333333
+train,Acne and Rosacea Photos,rosacea-nose-41.jpg,474,720,474x720,RGB,0.6583333333333333
+train,Acne and Rosacea Photos,rosacea-nose-43.jpg,720,473,720x473,RGB,1.522198731501057
+train,Acne and Rosacea Photos,rosacea-nose-47.jpg,486,720,486x720,RGB,0.675
+train,Acne and Rosacea Photos,rosacea-nose-48.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,rosacea-nose-49.jpg,720,482,720x482,RGB,1.4937759336099585
+train,Acne and Rosacea Photos,rosacea-nose-5.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-nose-50.jpg,720,478,720x478,RGB,1.506276150627615
+train,Acne and Rosacea Photos,rosacea-nose-52.jpg,720,481,720x481,RGB,1.496881496881497
+train,Acne and Rosacea Photos,rosacea-nose-54.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-nose-55.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Acne and Rosacea Photos,rosacea-nose-56.jpg,483,720,483x720,RGB,0.6708333333333333
+train,Acne and Rosacea Photos,rosacea-nose-57.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Acne and Rosacea Photos,rosacea-nose-58.jpg,720,474,720x474,RGB,1.518987341772152
+train,Acne and Rosacea Photos,rosacea-nose-6.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-nose-60.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-nose-61.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Acne and Rosacea Photos,rosacea-nose-64.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-65.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-66.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-nose-8.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-nose-9.jpg,720,480,720x480,RGB,1.5
+train,Acne and Rosacea Photos,rosacea-steroid-1.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-steroid-3.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,rosacea-steroid-4.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Acne and Rosacea Photos,rosacea-steroid-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,Sebaceous-glands-Areola-2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,Sebaceous-glands-Areola-3.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,Sebaceous-glands-Areola-4.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,Sebaceous-glands-labia-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Acne and Rosacea Photos,sebaceous-glands-upper-lip-1.jpg,720,596,720x596,RGB,1.2080536912751678
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-10.jpg,720,608,720x608,RGB,1.1842105263157894
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-13.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-15.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-167.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-17.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-19.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-21.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-22.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-26.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-29.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-3.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-30.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-33.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-35.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-39.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-4.jpg,720,473,720x473,RGB,1.522198731501057
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-42.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-47.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-50.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-53.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-55.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-56.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-57.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-58.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-5FU.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-60.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-7.jpg,720,478,720x478,RGB,1.506276150627615
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-8.jpg,720,486,720x486,RGB,1.4814814814814814
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-9.jpg,720,488,720x488,RGB,1.4754098360655739
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-Carac.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-1.jpg,481,720,481x720,RGB,0.6680555555555555
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-11.jpg,591,720,591x720,RGB,0.8208333333333333
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-12.jpg,720,452,720x452,RGB,1.592920353982301
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-15.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-16.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-2.jpg,494,720,494x720,RGB,0.6861111111111111
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-21.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-22.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-24.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-26.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-27.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-29.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-3.jpg,486,720,486x720,RGB,0.675
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-32.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-35.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-36.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-43.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-45.jpg,500,720,500x720,RGB,0.6944444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-5.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-56.jpg,468,720,468x720,RGB,0.65
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-6.jpg,720,665,720x665,RGB,1.0827067669172932
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-61.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-65.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-66.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-67.jpg,465,720,465x720,RGB,0.6458333333333334
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-68.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-7.jpg,598,720,598x720,RGB,0.8305555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-1.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-10.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-12.jpg,720,478,720x478,RGB,1.506276150627615
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-13.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-14.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-15.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-18.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-19.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-2.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-22.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-25.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-26.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-27.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-29.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-3.jpg,490,720,490x720,RGB,0.6805555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-30.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-32.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-33.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-34.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-4.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-43.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-45.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-46.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-48.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-49.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-51.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-52.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-53.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-54.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-55.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-56.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-57.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-6.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-60.jpg,479,720,479x720,RGB,0.6652777777777777
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-7.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-8.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-9.jpg,720,469,720x469,RGB,1.535181236673774
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-horn-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-horn-2.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-horn-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-horn-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-11.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-22.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-32.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-34.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-36.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-39.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-41.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-52.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-56.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-57.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-10.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-11.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-14.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-15.jpg,720,478,720x478,RGB,1.506276150627615
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-2.jpg,469,720,469x720,RGB,0.6513888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-7.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-1.jpg,474,720,474x720,RGB,0.6583333333333333
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-10.jpg,720,489,720x489,RGB,1.4723926380368098
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-14.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-15.jpg,720,668,720x668,RGB,1.0778443113772456
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-16.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-19.jpg,720,487,720x487,RGB,1.4784394250513346
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-21.jpg,486,720,486x720,RGB,0.675
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-22.jpg,720,486,720x486,RGB,1.4814814814814814
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-24.jpg,720,491,720x491,RGB,1.4663951120162932
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-25.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-27.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-28.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-29.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-3.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-30.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-31.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-32.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-33.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-37.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-38.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-4.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-40.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-41.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-42.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-5.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-6.jpg,720,663,720x663,RGB,1.085972850678733
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-7.jpg,470,720,470x720,RGB,0.6527777777777778
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-8.jpg,720,484,720x484,RGB,1.487603305785124
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-9.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-histology-1.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-124.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-86.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-89.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-1.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-10.jpg,720,476,720x476,RGB,1.5126050420168067
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-11.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-12.jpg,720,488,720x488,RGB,1.4754098360655739
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-14.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-15.jpg,720,468,720x468,RGB,1.5384615384615385
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-18.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-19.jpg,720,608,720x608,RGB,1.1842105263157894
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-2.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-20.jpg,720,492,720x492,RGB,1.4634146341463414
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-21.jpg,720,462,720x462,RGB,1.5584415584415585
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-22.jpg,720,462,720x462,RGB,1.5584415584415585
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-24.jpg,720,561,720x561,RGB,1.2834224598930482
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-25.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-28.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-29.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-31.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-33.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-34.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-35.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-36.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-38.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-4.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-5.jpg,720,486,720x486,RGB,1.4814814814814814
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-6.jpg,720,482,720x482,RGB,1.4937759336099585
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-9.jpg,482,720,482x720,RGB,0.6694444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-1.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-10.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-12.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-13.jpg,483,720,483x720,RGB,0.6708333333333333
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-14.jpg,482,720,482x720,RGB,0.6694444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-15.jpg,720,648,720x648,RGB,1.1111111111111112
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-17.jpg,720,473,720x473,RGB,1.522198731501057
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-19.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-20.jpg,720,476,720x476,RGB,1.5126050420168067
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-21.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-22.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-23.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-25.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-29.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-3.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-33.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-6.jpg,720,473,720x473,RGB,1.522198731501057
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-7.jpg,720,486,720x486,RGB,1.4814814814814814
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-9.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-10.jpg,475,720,475x720,RGB,0.6597222222222222
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-11.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-12.jpg,720,483,720x483,RGB,1.4906832298136645
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-14.jpg,720,477,720x477,RGB,1.509433962264151
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-19.jpg,590,720,590x720,RGB,0.8194444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-2.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-20.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-22.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-23.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-25.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-26.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-28.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-29.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-3.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-30.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-31.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-32.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-33.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-37.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-38.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-39.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-4.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-42.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-44.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-45.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-46.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-48.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-49.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-5.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-50.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-52.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-54.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-57.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-58.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-6.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-60.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-62.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-63.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-64.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-65.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-66.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-67.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-70.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-72.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-73.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-74.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-8.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-1.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-15.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-19.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-21.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-31.jpg,720,484,720x484,RGB,1.487603305785124
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-32.jpg,720,478,720x478,RGB,1.506276150627615
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-46.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-51.jpg,720,540,720x540,RGB,1.3333333333333333
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-58.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-63.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-69.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-8.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,ctcl-79.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-19.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-23.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-28.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-36.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-40.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,leukoplakia-2.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-10.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-3.jpg,471,720,471x720,RGB,0.6541666666666667
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-4.jpg,720,461,720x461,RGB,1.561822125813449
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-5.jpg,599,720,599x720,RGB,0.8319444444444445
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-7.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-1.jpg,720,474,720x474,RGB,1.518987341772152
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-10.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-11.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-15.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-16.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-17.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-18.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-2.jpg,720,610,720x610,RGB,1.180327868852459
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-21.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-22.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-23.jpg,720,480,720x480,RGB,1.5
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-27.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-4.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-9.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-1.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-3.jpg,478,720,478x720,RGB,0.6638888888888889
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-4.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-6.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Atopic Dermatitis Photos,05Atopic010203.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopic0110053.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05atopic011005323.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05atopic0124052.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05Atopic030203.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05Atopic031011.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopic0327061.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05Atopic0329041.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopic051704.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05Atopic1006.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Atopic Dermatitis Photos,05atopicDerm040405ok1.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05AtopicFace0105040k1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFace0105042ok.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFace0105043ok.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFace010504ok.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopicFace012405.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05atopicFace040306.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05AtopicFace1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopicFace100305.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05atopicFace1003051.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05AtopicFace14.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFace2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFace28.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05AtopicFaceBaby.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05atopicInfection672-GP3.jpg,464,720,464x720,RGB,0.6444444444444445
+train,Atopic Dermatitis Photos,05atopicMouth012306.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05KeratosisPilaris.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05keratosisPilaris020204.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Atopic Dermatitis Photos,05keratosisPilaris020705.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris032105.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris0508062.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris0508063.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05KeratosisPilaris0510042.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05KeratosisPilaris0510047.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05KeratosisPilaris0510048.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05keratosisPilaris0807061.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Atopic Dermatitis Photos,05keratosisPilaris0807062.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Atopic Dermatitis Photos,05keratosisPilaris0807063.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris0830041.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris08300430000.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris121304.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05keratosisPilaris1213041.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,05KeratosisPilaris5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Atopic Dermatitis Photos,05mouthChild122206.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,10IMG001.jpg,461,720,461x720,RGB,0.6402777777777777
+train,Atopic Dermatitis Photos,10IMG002.jpg,466,720,466x720,RGB,0.6472222222222223
+train,Atopic Dermatitis Photos,12IMG004.jpg,720,467,720x467,RGB,1.5417558886509637
+train,Atopic Dermatitis Photos,12IMG005.jpg,720,466,720x466,RGB,1.5450643776824033
+train,Atopic Dermatitis Photos,14IMG001.jpg,720,477,720x477,RGB,1.509433962264151
+train,Atopic Dermatitis Photos,14IMG002.jpg,720,463,720x463,RGB,1.5550755939524838
+train,Atopic Dermatitis Photos,14IMG012.jpg,720,478,720x478,RGB,1.506276150627615
+train,Atopic Dermatitis Photos,14IMG014.jpg,462,720,462x720,RGB,0.6416666666666667
+train,Atopic Dermatitis Photos,14IMG015.jpg,476,720,476x720,RGB,0.6611111111111111
+train,Atopic Dermatitis Photos,15IMG001.jpg,470,720,470x720,RGB,0.6527777777777778
+train,Atopic Dermatitis Photos,16IMG005.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Atopic Dermatitis Photos,1IMG004.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Atopic Dermatitis Photos,26-0002.jpg,720,592,720x592,RGB,1.2162162162162162
+train,Atopic Dermatitis Photos,26-0004.jpg,650,720,650x720,RGB,0.9027777777777778
+train,Atopic Dermatitis Photos,3IMG006.jpg,720,475,720x475,RGB,1.5157894736842106
+train,Atopic Dermatitis Photos,3IMG013.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Atopic Dermatitis Photos,3IMG014.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Atopic Dermatitis Photos,4th1IMG008.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Atopic Dermatitis Photos,4th1IMG013.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Atopic Dermatitis Photos,4th1IMG021.jpg,720,452,720x452,RGB,1.592920353982301
+train,Atopic Dermatitis Photos,5T-0004.jpg,692,720,692x720,RGB,0.9611111111111111
+train,Atopic Dermatitis Photos,5T-0005.jpg,620,720,620x720,RGB,0.8611111111111112
+train,Atopic Dermatitis Photos,5T-0006.jpg,601,720,601x720,RGB,0.8347222222222223
+train,Atopic Dermatitis Photos,5T-0007.jpg,720,622,720x622,RGB,1.157556270096463
+train,Atopic Dermatitis Photos,6IMG006.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Atopic Dermatitis Photos,6IMG009.jpg,720,481,720x481,RGB,1.496881496881497
+train,Atopic Dermatitis Photos,6IMG010.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,7IMG003.jpg,720,480,720x480,RGB,1.5
+train,Atopic Dermatitis Photos,7IMG004.jpg,720,478,720x478,RGB,1.506276150627615
+train,Atopic Dermatitis Photos,7IMG007.jpg,485,720,485x720,RGB,0.6736111111111112
+train,Atopic Dermatitis Photos,9IMG008.jpg,720,471,720x471,RGB,1.5286624203821657
+train,Atopic Dermatitis Photos,9IMG013.jpg,720,479,720x479,RGB,1.5031315240083507
+train,Atopic Dermatitis Photos,9IMG015.jpg,720,478,720x478,RGB,1.506276150627615
+train,Atopic Dermatitis Photos,9IMG016.jpg,720,490,720x490,RGB,1.469387755102041
+train,Atopic Dermatitis Photos,9IMG017.jpg,720,485,720x485,RGB,1.4845360824742269
+train,Atopic Dermatitis Photos,9IMG020.jpg,720,481,720x481,RGB,1.496881496881497
+train,Atopic Dermatitis Photos,AtopicIMG011-GP3.jpg,488,720,488x720,RGB,0.6777777777777778
+train,Atopic Dermatitis Photos,AtopicIMG012-GP3.jpg,481,720,481x720,RGB,0.6680555555555555
+train,Atopic Dermatitis Photos,IchthosisIMG019-GP3.jpg,720,510,720x510,RGB,1.411764705882353
+train,Atopic Dermatitis Photos,IchthosisIMG023-GP3.jpg,481,720,481x720,RGB,0.6680555555555555
+train,Atopic Dermatitis Photos,KeratosisIMG005-GP3.jpg,506,720,506x720,RGB,0.7027777777777777
+train,Cellulitis Impetigo and other Bacterial Infections,09EczemaStaph020217.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Cellulitis-16.jpg,477,720,477x720,RGB,0.6625
+train,Cellulitis Impetigo and other Bacterial Infections,Ecthyma-1.jpg,720,678,720x678,RGB,1.0619469026548674
+train,Cellulitis Impetigo and other Bacterial Infections,Erysipelas-1.jpg,482,720,482x720,RGB,0.6694444444444444
+train,Cellulitis Impetigo and other Bacterial Infections,Erysipelas-10.jpg,498,720,498x720,RGB,0.6916666666666667
+train,Cellulitis Impetigo and other Bacterial Infections,Erysipelas-3.jpg,590,720,590x720,RGB,0.8194444444444444
+train,Cellulitis Impetigo and other Bacterial Infections,Erysipelas-4.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-24.jpg,484,720,484x720,RGB,0.6722222222222223
+train,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-3.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-5.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Furuncles-Carbuncles-27.jpg,490,720,490x720,RGB,0.6805555555555556
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-13.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-25.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-26.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-3.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-32.jpg,720,596,720x596,RGB,1.2080536912751678
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-36.jpg,720,493,720x493,RGB,1.460446247464503
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-50.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-62.jpg,720,477,720x477,RGB,1.509433962264151
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-67.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-68.jpg,720,489,720x489,RGB,1.4723926380368098
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-7.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-74.jpg,487,720,487x720,RGB,0.6763888888888889
+train,Cellulitis Impetigo and other Bacterial Infections,impetigo-9.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Leprosy-1.jpg,489,720,489x720,RGB,0.6791666666666667
+train,Cellulitis Impetigo and other Bacterial Infections,Leprosy-10.jpg,720,517,720x517,RGB,1.3926499032882012
+train,Cellulitis Impetigo and other Bacterial Infections,Leprosy-11.jpg,720,512,720x512,RGB,1.40625
+train,Cellulitis Impetigo and other Bacterial Infections,Leprosy-8.jpg,720,529,720x529,RGB,1.3610586011342154
+train,Cellulitis Impetigo and other Bacterial Infections,Leprosy-9.jpg,720,522,720x522,RGB,1.3793103448275863
+train,Cellulitis Impetigo and other Bacterial Infections,Lupus-vulgaris-1.jpg,466,720,466x720,RGB,0.6472222222222223
+train,Cellulitis Impetigo and other Bacterial Infections,Pseudomonas-Folliculitis-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Pseudomonas-Folliculitis-7.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Cellulitis Impetigo and other Bacterial Infections,Pseudomonas-Folliculitis-8.jpg,720,464,720x464,RGB,1.5517241379310345
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-12.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-13.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-20.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-21.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-24.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-27.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-28.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-29.jpg,720,480,720x480,RGB,1.5
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-10.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-13.jpg,480,720,480x720,RGB,0.6666666666666666
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-15.jpg,720,611,720x611,RGB,1.1783960720130933
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-16.jpg,720,469,720x469,RGB,1.535181236673774
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-17.jpg,720,589,720x589,RGB,1.2224108658743633
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-18.jpg,720,597,720x597,RGB,1.2060301507537687
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-3.jpg,472,720,472x720,RGB,0.6555555555555556
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-9.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-Chin-2.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,03ContactDermLids1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,03eczema091205.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,03Eczema0915.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,04acidBurn89-GP3.jpg,418,484,418x484,RGB,0.8636363636363636
+train,Eczema Photos,04acidBurn891-GP3.jpg,435,528,435x528,RGB,0.8238636363636364
+train,Eczema Photos,eczema-acute-20.jpg,477,720,477x720,RGB,0.6625
+train,Eczema Photos,eczema-acute-22.jpg,473,720,473x720,RGB,0.6569444444444444
+train,Eczema Photos,eczema-chronic-19.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-face-1.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,eczema-face-11.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-face-2.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-face-6.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,eczema-face-9.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,eczema-lids-1.jpg,720,477,720x477,RGB,1.509433962264151
+train,Eczema Photos,eczema-lids-11.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-lids-12.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-lids-14.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-lids-4.jpg,720,477,720x477,RGB,1.509433962264151
+train,Eczema Photos,eczema-lids-5.jpg,720,477,720x477,RGB,1.509433962264151
+train,Eczema Photos,eczema-lids-6.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,eczema-lids-8.jpg,720,472,720x472,RGB,1.5254237288135593
+train,Eczema Photos,eczema-lids-9.jpg,720,480,720x480,RGB,1.5
+train,Eczema Photos,lichen-simplex-chronicus-16.jpg,720,589,720x589,RGB,1.2224108658743633
+train,Eczema Photos,lichen-simplex-chronicus-17.jpg,720,611,720x611,RGB,1.1783960720130933
+validation,Acne and Rosacea Photos,07AcnePittedScars.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,07PerioralDermNose.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,07rosacea010206OK.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,07RosaceaK02164.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,07RosaceaTel011204.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-closed-comedo-23.jpg,720,471,720x471,RGB,1.5286624203821657
+validation,Acne and Rosacea Photos,acne-cystic-101.jpg,485,720,485x720,RGB,0.6736111111111112
+validation,Acne and Rosacea Photos,acne-cystic-103.jpg,720,481,720x481,RGB,1.496881496881497
+validation,Acne and Rosacea Photos,acne-cystic-136.jpg,720,479,720x479,RGB,1.5031315240083507
+validation,Acne and Rosacea Photos,acne-cystic-137.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,acne-cystic-147.jpg,590,720,590x720,RGB,0.8194444444444444
+validation,Acne and Rosacea Photos,acne-cystic-19.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-21.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-27.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-37.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-38.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-45.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-cystic-84.jpg,517,720,517x720,RGB,0.7180555555555556
+validation,Acne and Rosacea Photos,acne-cystic-87.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-cystic-88.jpg,720,466,720x466,RGB,1.5450643776824033
+validation,Acne and Rosacea Photos,acne-cystic-9.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-cystic-91.jpg,720,469,720x469,RGB,1.535181236673774
+validation,Acne and Rosacea Photos,acne-cystic-97.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-excoriated-1.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,acne-excoriated-27.jpg,720,477,720x477,RGB,1.509433962264151
+validation,Acne and Rosacea Photos,acne-excoriated-28.jpg,494,720,494x720,RGB,0.6861111111111111
+validation,Acne and Rosacea Photos,acne-excoriated-3.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,acne-excoriated-8.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-infantile-13.jpg,720,514,720x514,RGB,1.4007782101167314
+validation,Acne and Rosacea Photos,acne-open-comedo-19.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-open-comedo-25.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-open-comedo-34.jpg,470,720,470x720,RGB,0.6527777777777778
+validation,Acne and Rosacea Photos,acne-open-comedo-4.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-open-comedo-48.jpg,482,720,482x720,RGB,0.6694444444444444
+validation,Acne and Rosacea Photos,acne-open-comedo-53.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-open-comedo-60.jpg,720,468,720x468,RGB,1.5384615384615385
+validation,Acne and Rosacea Photos,acne-open-comedo-62.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-open-comedo-73.jpg,491,720,491x720,RGB,0.6819444444444445
+validation,Acne and Rosacea Photos,acne-primary-lesion-5.jpg,477,720,477x720,RGB,0.6625
+validation,Acne and Rosacea Photos,acne-primary-lesion-7.jpg,477,720,477x720,RGB,0.6625
+validation,Acne and Rosacea Photos,acne-pustular-21.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,acne-pustular-27.jpg,720,468,720x468,RGB,1.5384615384615385
+validation,Acne and Rosacea Photos,acne-pustular-34.jpg,720,471,720x471,RGB,1.5286624203821657
+validation,Acne and Rosacea Photos,acne-pustular-36.jpg,484,720,484x720,RGB,0.6722222222222223
+validation,Acne and Rosacea Photos,acne-pustular-41.jpg,720,475,720x475,RGB,1.5157894736842106
+validation,Acne and Rosacea Photos,acne-scar-5.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-scar-7.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,acne-scar-9.jpg,720,606,720x606,RGB,1.188118811881188
+validation,Acne and Rosacea Photos,anal-Comedones-2.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,fordyce-spots-4.jpg,720,493,720x493,RGB,1.460446247464503
+validation,Acne and Rosacea Photos,Forest-2.jpg,720,768,720x768,RGB,0.9375
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-1.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-106.jpg,720,491,720x491,RGB,1.4663951120162932
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-13.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-18.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-45.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-58.jpg,476,720,476x720,RGB,0.6611111111111111
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-59.jpg,484,720,484x720,RGB,0.6722222222222223
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-61.jpg,495,720,495x720,RGB,0.6875
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-64.jpg,720,628,720x628,RGB,1.1464968152866242
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-77.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-8.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-95.jpg,720,486,720x486,RGB,1.4814814814814814
+validation,Acne and Rosacea Photos,hidradenitis-suppurativa-97.jpg,720,477,720x477,RGB,1.509433962264151
+validation,Acne and Rosacea Photos,milia-10.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,milia-13.jpg,720,464,720x464,RGB,1.5517241379310345
+validation,Acne and Rosacea Photos,milia-16.jpg,720,479,720x479,RGB,1.5031315240083507
+validation,Acne and Rosacea Photos,minocycline-pigmentation-3.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,perioral-dermatitis-116.jpg,466,720,466x720,RGB,0.6472222222222223
+validation,Acne and Rosacea Photos,perioral-dermatitis-119.jpg,720,471,720x471,RGB,1.5286624203821657
+validation,Acne and Rosacea Photos,perioral-dermatitis-127.jpg,480,477,480x477,RGB,1.0062893081761006
+validation,Acne and Rosacea Photos,perioral-dermatitis-129.jpg,720,477,720x477,RGB,1.509433962264151
+validation,Acne and Rosacea Photos,perioral-dermatitis-13.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,perioral-dermatitis-132.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-141.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-15.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,perioral-dermatitis-19.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,perioral-dermatitis-33.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-42.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-44.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-56.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-86.jpg,720,483,720x483,RGB,1.4906832298136645
+validation,Acne and Rosacea Photos,perioral-dermatitis-88.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,perioral-dermatitis-89.jpg,720,489,720x489,RGB,1.4723926380368098
+validation,Acne and Rosacea Photos,perioral-dermatitis-90.jpg,720,461,720x461,RGB,1.561822125813449
+validation,Acne and Rosacea Photos,perioral-dermatitis-93.jpg,720,518,720x518,RGB,1.38996138996139
+validation,Acne and Rosacea Photos,perioral-dermatitis-98.jpg,720,465,720x465,RGB,1.5483870967741935
+validation,Acne and Rosacea Photos,rhinophyma-3.jpg,464,720,464x720,RGB,0.6444444444444445
+validation,Acne and Rosacea Photos,rosacea-103.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,rosacea-105.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,rosacea-108.jpg,575,720,575x720,RGB,0.7986111111111112
+validation,Acne and Rosacea Photos,rosacea-116.jpg,473,720,473x720,RGB,0.6569444444444444
+validation,Acne and Rosacea Photos,rosacea-15.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-16.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-25.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,rosacea-28.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-29.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-36.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-4.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,rosacea-43.jpg,464,720,464x720,RGB,0.6444444444444445
+validation,Acne and Rosacea Photos,rosacea-49.jpg,489,720,489x720,RGB,0.6791666666666667
+validation,Acne and Rosacea Photos,rosacea-51.jpg,484,720,484x720,RGB,0.6722222222222223
+validation,Acne and Rosacea Photos,rosacea-52.jpg,479,720,479x720,RGB,0.6652777777777777
+validation,Acne and Rosacea Photos,rosacea-53.jpg,479,720,479x720,RGB,0.6652777777777777
+validation,Acne and Rosacea Photos,rosacea-54.jpg,476,720,476x720,RGB,0.6611111111111111
+validation,Acne and Rosacea Photos,rosacea-7.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,rosacea-72.jpg,603,720,603x720,RGB,0.8375
+validation,Acne and Rosacea Photos,rosacea-78.jpg,486,720,486x720,RGB,0.675
+validation,Acne and Rosacea Photos,rosacea-79.jpg,469,720,469x720,RGB,0.6513888888888889
+validation,Acne and Rosacea Photos,rosacea-82.jpg,720,465,720x465,RGB,1.5483870967741935
+validation,Acne and Rosacea Photos,rosacea-granulomatous-2.jpg,720,464,720x464,RGB,1.5517241379310345
+validation,Acne and Rosacea Photos,rosacea-nose-10.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,rosacea-nose-15.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Acne and Rosacea Photos,rosacea-nose-24.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Acne and Rosacea Photos,rosacea-nose-25.jpg,474,720,474x720,RGB,0.6583333333333333
+validation,Acne and Rosacea Photos,rosacea-nose-31.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,rosacea-nose-33.jpg,463,720,463x720,RGB,0.6430555555555556
+validation,Acne and Rosacea Photos,rosacea-nose-37.jpg,482,720,482x720,RGB,0.6694444444444444
+validation,Acne and Rosacea Photos,rosacea-nose-38.jpg,469,720,469x720,RGB,0.6513888888888889
+validation,Acne and Rosacea Photos,rosacea-nose-39.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Acne and Rosacea Photos,rosacea-nose-44.jpg,473,720,473x720,RGB,0.6569444444444444
+validation,Acne and Rosacea Photos,rosacea-nose-46.jpg,485,720,485x720,RGB,0.6736111111111112
+validation,Acne and Rosacea Photos,rosacea-nose-51.jpg,720,475,720x475,RGB,1.5157894736842106
+validation,Acne and Rosacea Photos,rosacea-nose-59.jpg,473,720,473x720,RGB,0.6569444444444444
+validation,Acne and Rosacea Photos,rosacea-nose-62.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,rosacea-nose-63.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Acne and Rosacea Photos,rosacea-nose-7.jpg,720,480,720x480,RGB,1.5
+validation,Acne and Rosacea Photos,rosacea-steroid-7.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-1.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-11.jpg,720,594,720x594,RGB,1.2121212121212122
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-145.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-189.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-2.jpg,720,481,720x481,RGB,1.496881496881497
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-31.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-32.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-38.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-45.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-46.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-5.jpg,720,475,720x475,RGB,1.5157894736842106
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-51.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-59.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-10.jpg,603,720,603x720,RGB,0.8375
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-25.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-63.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-9.jpg,720,604,720x604,RGB,1.1920529801324504
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-28.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-35.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-40.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-41.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-5.jpg,720,490,720x490,RGB,1.469387755102041
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-58.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-46.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-lesion-48.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-1.jpg,488,720,488x720,RGB,0.6777777777777778
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-3.jpg,471,720,471x720,RGB,0.6541666666666667
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-4.jpg,720,469,720x469,RGB,1.535181236673774
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-5.jpg,478,720,478x720,RGB,0.6638888888888889
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-6.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-9.jpg,472,720,472x720,RGB,0.6555555555555556
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-18.jpg,720,463,720x463,RGB,1.5550755939524838
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-20.jpg,720,483,720x483,RGB,1.4906832298136645
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-34.jpg,720,464,720x464,RGB,1.5517241379310345
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-36.jpg,464,720,464x720,RGB,0.6444444444444445
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-histology-2.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-88.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-92.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-23.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-37.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-18.jpg,720,465,720x465,RGB,1.5483870967741935
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-2.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-24.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-30.jpg,720,464,720x464,RGB,1.5517241379310345
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-31.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-34.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-1.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-16.jpg,475,720,475x720,RGB,0.6597222222222222
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-17.jpg,720,466,720x466,RGB,1.5450643776824033
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-27.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-47.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-51.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-68.jpg,464,720,464x720,RGB,0.6444444444444445
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-69.jpg,720,487,720x487,RGB,1.4784394250513346
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-71.jpg,720,500,720x500,RGB,1.44
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-42.jpg,720,498,720x498,RGB,1.4457831325301205
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-70.jpg,464,720,464x720,RGB,0.6444444444444445
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-12.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-14.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-face-8.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-12.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-19.jpg,720,480,720x480,RGB,1.5
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-20.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-7.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Atopic Dermatitis Photos,05atopicDerm040405ok2.jpg,720,480,720x480,RGB,1.5
+validation,Atopic Dermatitis Photos,05atopicFace1003052.jpg,720,480,720x480,RGB,1.5
+validation,Atopic Dermatitis Photos,05AtopicFaceBaby1.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05AtopicMouth54.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05DennieMorganFolds.jpg,720,540,720x540,RGB,1.3333333333333333
+validation,Atopic Dermatitis Photos,05keratosisPilaris0207051.jpg,720,480,720x480,RGB,1.5
+validation,Atopic Dermatitis Photos,05keratosisPilaris0321051.jpg,720,480,720x480,RGB,1.5
+validation,Atopic Dermatitis Photos,05KeratosisPilaris051004.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05KeratosisPilaris0510041.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05KeratosisPilaris0510043.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05KeratosisPilaris0510044.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,05KeratosisPilaris0510045.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,12IMG006.jpg,720,474,720x474,RGB,1.518987341772152
+validation,Atopic Dermatitis Photos,13IMG008.jpg,470,720,470x720,RGB,0.6527777777777778
+validation,Atopic Dermatitis Photos,1IMG002.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Atopic Dermatitis Photos,3IMG016.jpg,480,720,480x720,RGB,0.6666666666666666
+validation,Atopic Dermatitis Photos,3IMG017.jpg,720,476,720x476,RGB,1.5126050420168067
+validation,Atopic Dermatitis Photos,4th1IMG016.jpg,720,477,720x477,RGB,1.509433962264151
+validation,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-4.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-10.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-22.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-24.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-5.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-55.jpg,720,593,720x593,RGB,1.2141652613827993
+validation,Cellulitis Impetigo and other Bacterial Infections,impetigo-72.jpg,493,720,493x720,RGB,0.6847222222222222
+validation,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-25.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-30.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,Staphylococcal-Folliculitis-31.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-14.jpg,720,480,720x480,RGB,1.5
+validation,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-19.jpg,720,595,720x595,RGB,1.2100840336134453
+validation,Eczema Photos,eczema-acute-21.jpg,477,720,477x720,RGB,0.6625
+validation,Eczema Photos,eczema-ears-5.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Eczema Photos,eczema-face-10.jpg,720,472,720x472,RGB,1.5254237288135593
+validation,Eczema Photos,eczema-lids-2.jpg,720,477,720x477,RGB,1.509433962264151
+validation,Eczema Photos,eczema-subacute-61.jpg,477,720,477x720,RGB,0.6625
+test,Acne and Rosacea Photos,07RosaceaForehead.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,07RosaceaK02165.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,07SteroidPerioral.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,07SteroidRosacea43.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,07SteroidRosGlab.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,23VesselsNose1.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,acne-closed-comedo-13.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-closed-comedo-18.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Acne and Rosacea Photos,acne-closed-comedo-27.jpg,720,470,720x470,RGB,1.5319148936170213
+test,Acne and Rosacea Photos,acne-closed-comedo-29.jpg,720,473,720x473,RGB,1.522198731501057
+test,Acne and Rosacea Photos,acne-closed-comedo-36.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,acne-closed-comedo-9.jpg,720,486,720x486,RGB,1.4814814814814814
+test,Acne and Rosacea Photos,acne-cystic-107.jpg,720,465,720x465,RGB,1.5483870967741935
+test,Acne and Rosacea Photos,acne-cystic-110.jpg,490,720,490x720,RGB,0.6805555555555556
+test,Acne and Rosacea Photos,acne-cystic-113.jpg,720,478,720x478,RGB,1.506276150627615
+test,Acne and Rosacea Photos,acne-cystic-114.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Acne and Rosacea Photos,acne-cystic-117.jpg,482,720,482x720,RGB,0.6694444444444444
+test,Acne and Rosacea Photos,acne-cystic-120.jpg,467,720,467x720,RGB,0.6486111111111111
+test,Acne and Rosacea Photos,acne-cystic-121.jpg,720,475,720x475,RGB,1.5157894736842106
+test,Acne and Rosacea Photos,acne-cystic-127.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,acne-cystic-135.jpg,720,478,720x478,RGB,1.506276150627615
+test,Acne and Rosacea Photos,acne-cystic-141.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-cystic-142.jpg,597,720,597x720,RGB,0.8291666666666667
+test,Acne and Rosacea Photos,acne-cystic-143.jpg,592,720,592x720,RGB,0.8222222222222222
+test,Acne and Rosacea Photos,acne-cystic-150.jpg,477,720,477x720,RGB,0.6625
+test,Acne and Rosacea Photos,acne-cystic-24.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,acne-cystic-32.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-cystic-39.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-cystic-5.jpg,720,540,720x540,RGB,1.3333333333333333
+test,Acne and Rosacea Photos,acne-excoriated-10.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,acne-excoriated-11.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-excoriated-14.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Acne and Rosacea Photos,acne-excoriated-15.jpg,720,661,720x661,RGB,1.0892586989409985
+test,Acne and Rosacea Photos,acne-excoriated-25.jpg,487,720,487x720,RGB,0.6763888888888889
+test,Acne and Rosacea Photos,acne-infantile-15.jpg,720,605,720x605,RGB,1.1900826446280992
+test,Acne and Rosacea Photos,acne-infantile-16.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,acne-infantile-8.jpg,473,720,473x720,RGB,0.6569444444444444
+test,Acne and Rosacea Photos,acne-infantile-9.jpg,720,492,720x492,RGB,1.4634146341463414
+test,Acne and Rosacea Photos,acne-mechanica-1.jpg,606,720,606x720,RGB,0.8416666666666667
+test,Acne and Rosacea Photos,acne-open-comedo-1.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-open-comedo-12.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-open-comedo-16.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,acne-open-comedo-2.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-open-comedo-3.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-open-comedo-36.jpg,473,720,473x720,RGB,0.6569444444444444
+test,Acne and Rosacea Photos,acne-open-comedo-37.jpg,471,720,471x720,RGB,0.6541666666666667
+test,Acne and Rosacea Photos,acne-open-comedo-42.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-open-comedo-45.jpg,720,478,720x478,RGB,1.506276150627615
+test,Acne and Rosacea Photos,acne-open-comedo-59.jpg,720,473,720x473,RGB,1.522198731501057
+test,Acne and Rosacea Photos,acne-open-comedo-68.jpg,720,607,720x607,RGB,1.186161449752883
+test,Acne and Rosacea Photos,acne-pustular-10.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-pustular-4.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,acne-pustular-43.jpg,720,496,720x496,RGB,1.4516129032258065
+test,Acne and Rosacea Photos,acne-pustular-44.jpg,720,604,720x604,RGB,1.1920529801324504
+test,Acne and Rosacea Photos,acne-pustular-53.jpg,720,478,720x478,RGB,1.506276150627615
+test,Acne and Rosacea Photos,acne-pustular-62.jpg,592,720,592x720,RGB,0.8222222222222222
+test,Acne and Rosacea Photos,acne-pustular-68.jpg,473,720,473x720,RGB,0.6569444444444444
+test,Acne and Rosacea Photos,acne-pustular-69.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,acne-pustular-72.jpg,720,473,720x473,RGB,1.522198731501057
+test,Acne and Rosacea Photos,acne-pustular-74.jpg,720,479,720x479,RGB,1.5031315240083507
+test,Acne and Rosacea Photos,acne-pustular-8.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,acne-scar-4.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,acne-scar-6.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,Comedones-Ears.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,fordyce-spots-lip.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-102.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-12.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-14.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-28.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-37.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-4.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-63.jpg,488,720,488x720,RGB,0.6777777777777778
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-65.jpg,485,720,485x720,RGB,0.6736111111111112
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-67.jpg,720,488,720x488,RGB,1.4754098360655739
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-70.jpg,495,720,495x720,RGB,0.6875
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-76.jpg,720,479,720x479,RGB,1.5031315240083507
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-79.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-80.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-9.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-94.jpg,482,720,482x720,RGB,0.6694444444444444
+test,Acne and Rosacea Photos,hidradenitis-suppurativa-98.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,hyperhidrosis-1.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Acne and Rosacea Photos,hyperhidrosis-3.jpg,720,489,720x489,RGB,1.4723926380368098
+test,Acne and Rosacea Photos,milia-12.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Acne and Rosacea Photos,milia-17.jpg,720,488,720x488,RGB,1.4754098360655739
+test,Acne and Rosacea Photos,milia-18.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,nevus-comedonicus-1.jpg,720,497,720x497,RGB,1.448692152917505
+test,Acne and Rosacea Photos,perioral-dermatitis-108.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,perioral-dermatitis-114.jpg,720,482,720x482,RGB,1.4937759336099585
+test,Acne and Rosacea Photos,perioral-dermatitis-121.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,perioral-dermatitis-123.jpg,720,498,720x498,RGB,1.4457831325301205
+test,Acne and Rosacea Photos,perioral-dermatitis-124.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Acne and Rosacea Photos,perioral-dermatitis-130.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,perioral-dermatitis-131.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,perioral-dermatitis-133.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,perioral-dermatitis-134.jpg,720,474,720x474,RGB,1.518987341772152
+test,Acne and Rosacea Photos,perioral-dermatitis-14.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,perioral-dermatitis-51.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,perioral-dermatitis-52.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,perioral-dermatitis-53.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,perioral-dermatitis-59.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Acne and Rosacea Photos,rosacea-101.jpg,497,720,497x720,RGB,0.6902777777777778
+test,Acne and Rosacea Photos,rosacea-109.jpg,616,720,616x720,RGB,0.8555555555555555
+test,Acne and Rosacea Photos,rosacea-11.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,rosacea-110.jpg,720,477,720x477,RGB,1.509433962264151
+test,Acne and Rosacea Photos,rosacea-18.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,rosacea-26.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-34.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,rosacea-37.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-39.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-5.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,rosacea-73.jpg,585,720,585x720,RGB,0.8125
+test,Acne and Rosacea Photos,rosacea-74.jpg,471,720,471x720,RGB,0.6541666666666667
+test,Acne and Rosacea Photos,rosacea-75.jpg,496,720,496x720,RGB,0.6888888888888889
+test,Acne and Rosacea Photos,rosacea-8.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,rosacea-80.jpg,484,720,484x720,RGB,0.6722222222222223
+test,Acne and Rosacea Photos,rosacea-88.jpg,475,720,475x720,RGB,0.6597222222222222
+test,Acne and Rosacea Photos,rosacea-95.jpg,482,720,482x720,RGB,0.6694444444444444
+test,Acne and Rosacea Photos,rosacea-nose-1.jpg,720,480,720x480,RGB,1.5
+test,Acne and Rosacea Photos,rosacea-nose-16.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-nose-17.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-nose-21.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,rosacea-nose-30.jpg,471,720,471x720,RGB,0.6541666666666667
+test,Acne and Rosacea Photos,rosacea-nose-42.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-nose-45.jpg,484,720,484x720,RGB,0.6722222222222223
+test,Acne and Rosacea Photos,rosacea-nose-53.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Acne and Rosacea Photos,rosacea-steroid-2.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Acne and Rosacea Photos,Sebaceous-glands-Areola-1.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-12.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-134.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-14.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-16.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-18.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-25.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-34.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-41.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-43.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-49.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-cheilitis-sq-cell-lip-6.jpg,720,473,720x473,RGB,1.522198731501057
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-14.jpg,720,595,720x595,RGB,1.2100840336134453
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-28.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-30.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-34.jpg,487,720,487x720,RGB,0.6763888888888889
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-37.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-5FU-54.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-11.jpg,484,720,484x720,RGB,0.6722222222222223
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-17.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-20.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-21.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-38.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-39.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-42.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-50.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-face-59.jpg,487,720,487x720,RGB,0.6763888888888889
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-12.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,actinic-keratosis-nose-13.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-11.jpg,486,720,486x720,RGB,0.675
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-13.jpg,485,720,485x720,RGB,0.6736111111111112
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-23.jpg,485,720,485x720,RGB,0.6736111111111112
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-26.jpg,720,462,720x462,RGB,1.5584415584415585
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-35.jpg,472,720,472x720,RGB,0.6555555555555556
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-face-39.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lesion-125.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-13.jpg,720,481,720x481,RGB,1.496881496881497
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-16.jpg,720,484,720x484,RGB,1.487603305785124
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-27.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-3.jpg,720,482,720x482,RGB,1.4937759336099585
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-32.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-7.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lid-8.jpg,481,720,481x720,RGB,0.6680555555555555
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-11.jpg,720,485,720x485,RGB,1.4845360824742269
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-16.jpg,720,605,720x605,RGB,1.1900826446280992
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-27.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-32.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-4.jpg,720,474,720x474,RGB,1.518987341772152
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-5.jpg,720,477,720x477,RGB,1.509433962264151
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-lip-8.jpg,720,487,720x487,RGB,1.4784394250513346
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-13.jpg,590,720,590x720,RGB,0.8194444444444444
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-15.jpg,480,720,480x720,RGB,0.6666666666666666
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-18.jpg,720,473,720x473,RGB,1.522198731501057
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-21.jpg,464,720,464x720,RGB,0.6444444444444445
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-34.jpg,720,480,720x480,RGB,1.5
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-40.jpg,720,464,720x464,RGB,1.5517241379310345
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-56.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-7.jpg,720,474,720x474,RGB,1.518987341772152
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-nose-9.jpg,485,720,485x720,RGB,0.6736111111111112
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,basal-cell-carcinoma-pigmented-28.jpg,720,482,720x482,RGB,1.4937759336099585
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,granulation-tissue-8.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-13.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-14.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-lip-28.jpg,720,492,720x492,RGB,1.4634146341463414
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,squamous-cell-carcinoma-nose-5.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Actinic Keratosis Basal Cell Carcinoma and other Malignant Lesions,verrucous-carcinoma-3.jpg,720,459,720x459,RGB,1.5686274509803921
+test,Atopic Dermatitis Photos,05Atopic020203.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Atopic Dermatitis Photos,05atopic0517041.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Atopic Dermatitis Photos,05atopicFace041706.jpg,720,480,720x480,RGB,1.5
+test,Atopic Dermatitis Photos,05atopicFace1003053.jpg,720,480,720x480,RGB,1.5
+test,Atopic Dermatitis Photos,05AtopicFace43.jpg,720,472,720x472,RGB,1.5254237288135593
+test,Atopic Dermatitis Photos,05atopicFlid080105.jpg,720,480,720x480,RGB,1.5
+test,Atopic Dermatitis Photos,05atopicInfection67-GP3.jpg,464,720,464x720,RGB,0.6444444444444445
+test,Atopic Dermatitis Photos,05atopicInfection671-GP3.jpg,464,720,464x720,RGB,0.6444444444444445
+test,Atopic Dermatitis Photos,12IMG003.jpg,720,466,720x466,RGB,1.5450643776824033
+test,Atopic Dermatitis Photos,13IMG011.jpg,473,720,473x720,RGB,0.6569444444444444
+test,Atopic Dermatitis Photos,13IMG012.jpg,466,720,466x720,RGB,0.6472222222222223
+test,Atopic Dermatitis Photos,2IMG008.jpg,720,482,720x482,RGB,1.4937759336099585
+test,Atopic Dermatitis Photos,5IMG007.jpg,720,474,720x474,RGB,1.518987341772152
+test,Atopic Dermatitis Photos,5T-0019.jpg,646,720,646x720,RGB,0.8972222222222223
+test,Atopic Dermatitis Photos,6IMG015.jpg,720,482,720x482,RGB,1.4937759336099585
+test,Atopic Dermatitis Photos,6IMG016.jpg,479,720,479x720,RGB,0.6652777777777777
+test,Atopic Dermatitis Photos,7IMG002.jpg,720,485,720x485,RGB,1.4845360824742269
+test,Atopic Dermatitis Photos,IchthosisIMG001-GP3.jpg,508,720,508x720,RGB,0.7055555555555556
+test,Atopic Dermatitis Photos,IchthosisIMG006-GP3.jpg,486,720,486x720,RGB,0.675
+test,Cellulitis Impetigo and other Bacterial Infections,Folliculitis-7.jpg,720,480,720x480,RGB,1.5
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-15.jpg,720,480,720x480,RGB,1.5
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-23.jpg,720,480,720x480,RGB,1.5
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-33.jpg,720,455,720x455,RGB,1.5824175824175823
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-34.jpg,720,468,720x468,RGB,1.5384615384615385
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-35.jpg,473,720,473x720,RGB,0.6569444444444444
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-38.jpg,720,477,720x477,RGB,1.509433962264151
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-58.jpg,720,589,720x589,RGB,1.2224108658743633
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-61.jpg,720,477,720x477,RGB,1.509433962264151
+test,Cellulitis Impetigo and other Bacterial Infections,impetigo-73.jpg,495,720,495x720,RGB,0.6875
+test,Cellulitis Impetigo and other Bacterial Infections,Sycosis-Barbae-21.jpg,720,474,720x474,RGB,1.518987341772152
+test,Eczema Photos,eczema-face-4.jpg,720,480,720x480,RGB,1.5
+test,Eczema Photos,eczema-face-5.jpg,720,480,720x480,RGB,1.5
+test,Eczema Photos,eczema-lids-10.jpg,720,480,720x480,RGB,1.5
+test,Eczema Photos,eczema-lids-3.jpg,720,477,720x477,RGB,1.509433962264151
+test,Eczema Photos,eczema-lids-7.jpg,720,480,720x480,RGB,1.5
